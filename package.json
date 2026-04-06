@@ -1,0 +1,45 @@
+{
+  "name": "bash-mcp",
+  "version": "1.0.0",
+  "description": "A local stdio MCP server that exposes unrestricted Bash command execution after sourcing ~/.profile and ~/.bashrc.",
+  "main": "mcp_bash_server.js",
+  "bin": {
+    "bash-mcp": "./bash_mcp.sh"
+  },
+  "scripts": {
+    "test": "node --test tests/test_server.js"
+  },
+  "files": [
+    "bash_mcp.sh",
+    "install.sh",
+    "mcp_bash_server.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "bash",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "copilot"
+  ],
+  "author": "David Beveridge",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/davidjbeveridge/bash-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/davidjbeveridge/bash-mcp/issues"
+  },
+  "homepage": "https://github.com/davidjbeveridge/bash-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  }
+}
